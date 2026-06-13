@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — SlabReady</title>
+  <meta name="description" content="SlabReady Terms of Service. AI-assisted submission preparation tool for trading card collectors." />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #0a0a0f;
+      --surface:   #12121a;
+      --border:    #1e1e2e;
+      --cyan:      #00d4d4;
+      --emerald:   #00c896;
+      --text:      #e8e8f0;
+      --muted:     #6b6b8a;
+      --mono:      'Courier New', Courier, monospace;
+      --sans:      -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.25rem 2rem;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      background: rgba(10, 10, 15, 0.92);
+      backdrop-filter: blur(8px);
+      z-index: 100;
+    }
+
+    .nav-logo {
+      font-family: var(--mono);
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--cyan);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    .doc-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 4rem 2rem 6rem;
+    }
+
+    .doc-eyebrow {
+      font-family: var(--mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      color: var(--cyan);
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .doc-wrap h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4rem;
+    }
+
+    .doc-date {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-bottom: 3rem;
+    }
+
+    .doc-wrap h2 {
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--cyan);
+      text-transform: uppercase;
+      font-family: var(--mono);
+      margin-top: 2.5rem;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .doc-wrap h3 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .doc-wrap p {
+      font-size: 0.95rem;
+      color: #c0c0d0;
+      margin-bottom: 1rem;
+    }
+
+    .doc-wrap ul {
+      margin: 0.5rem 0 1rem 1.5rem;
+    }
+
+    .doc-wrap ul li {
+      font-size: 0.95rem;
+      color: #c0c0d0;
+      margin-bottom: 0.4rem;
+    }
+
+    .doc-wrap strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .highlight-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--cyan);
+      padding: 1.25rem 1.5rem;
+      border-radius: 0 4px 4px 0;
+      margin-bottom: 2rem;
+    }
+
+    .highlight-box p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .caps-block {
+      font-size: 0.85rem;
+      color: #c0c0d0;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    .disclaimer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 2rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-logo {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .footer-links a {
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: var(--text); }
+
+    @media (max-width: 600px) {
+      nav { padding: 1rem; }
+      .nav-links { gap: 1rem; }
+      .doc-wrap { padding: 2.5rem 1.25rem 4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="/">SLABREADY</a>
+    <ul class="nav-links">
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/terms.html">Terms</a></li>
+    </ul>
+  </nav>
+
+  <div class="doc-wrap">
+
+    <p class="doc-eyebrow">Legal</p>
+    <h1>Terms of Service</h1>
+    <p class="doc-date">Last updated: June 2026</p>
+
+    <div class="highlight-box">
+      <p><strong>SlabReady provides AI-assisted estimates only.</strong> These are not official grades from PSA, BGS, CGC, SGC, or any grading company. Actual grades may differ from SlabReady estimates.</p>
+    </div>
+
+    <h2>1. Acceptance of Terms</h2>
+    <p>By downloading, installing, or using the SlabReady mobile application ("the App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the App.</p>
+
+    <h2>2. Description of Service</h2>
+    <p>SlabReady is an AI-assisted submission preparation tool for trading card collectors. The App provides card scanning and image capture, AI-assisted centering, corner, edge, and surface analysis, submission outlook and candidate assessments, and submission tracking and documentation.</p>
+
+    <h2>3. AI-Assisted Analysis and Submission Outlooks</h2>
+    <p>All grading analysis, candidate labels, and submission outlooks produced by SlabReady are AI-generated estimates intended to assist in submission preparation. They are <strong>not</strong> official grades from PSA, BGS, CGC, SGC, or any other grading company.</p>
+    <ul>
+      <li>Actual grades assigned by grading companies may differ significantly from SlabReady estimates</li>
+      <li>Submission outlook labels, confidence indicators, and candidate assessments are for informational purposes only</li>
+      <li>SlabReady makes no guarantee, warranty, or representation regarding the accuracy of any grading estimate</li>
+      <li>You should not make financial decisions based solely on SlabReady estimates</li>
+      <li>SlabReady is a preparation and documentation tool, not a grading certification service</li>
+    </ul>
+
+    <h2>4. No Affiliation with Grading Companies</h2>
+    <p>SlabReady is an independent application. We are <strong>not</strong> affiliated with, endorsed by, or officially connected to Professional Sports Authenticator (PSA), Beckett Grading Services (BGS), Certified Guaranty Company (CGC), SGC, or any other trading card grading company.</p>
+    <p>All grading company names referenced in the App are used for descriptive purposes only to indicate submission preparation compatibility.</p>
+
+    <h2>5. Acceptable Use</h2>
+    <p>You agree to use SlabReady only for lawful purposes. You agree not to:</p>
+    <ul>
+      <li>Use the App to misrepresent card condition to buyers, sellers, or grading companies</li>
+      <li>Use the App to deceive or mislead buyers regarding card condition or authenticity</li>
+      <li>Attempt to reverse engineer, decompile, or modify the App</li>
+      <li>Use the App in any way that could damage, disable, or impair its functionality</li>
+    </ul>
+
+    <h2>6. Intellectual Property</h2>
+    <p>SlabReady, the SR logo, and all related branding are the intellectual property of the App's developer. The App's code, design, and content are protected by applicable copyright and intellectual property laws.</p>
+
+    <h2>7. Disclaimer of Warranties</h2>
+    <p class="caps-block">THE APP IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, WE DISCLAIM ALL WARRANTIES INCLUDING BUT NOT LIMITED TO: ACCURACY OR RELIABILITY OF GRADING ESTIMATES; FITNESS FOR A PARTICULAR PURPOSE; UNINTERRUPTED OR ERROR-FREE OPERATION; THAT THE APP WILL MEET YOUR REQUIREMENTS.</p>
+
+    <h2>8. Limitation of Liability</h2>
+    <p class="caps-block">TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, SLABREADY AND ITS DEVELOPER SHALL NOT BE LIABLE FOR: ANY FINANCIAL LOSS RESULTING FROM RELIANCE ON AI GRADE ESTIMATES; ANY DIFFERENCE BETWEEN SLABREADY ESTIMATES AND OFFICIAL GRADING COMPANY GRADES; LOSS OF DATA STORED ON YOUR DEVICE; ANY INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES. YOUR USE OF THE APP IS AT YOUR SOLE RISK.</p>
+
+    <h2>9. User Data and Privacy</h2>
+    <p>Your use of SlabReady is also governed by our <a href="/privacy.html" style="color: var(--cyan); text-decoration: none;">Privacy Policy</a>, which is incorporated into these Terms by reference. All scan data and card images are stored locally on your device.</p>
+
+    <h2>10. Local Data and Backups</h2>
+    <p>All scans, reports, and submission records are stored locally on your device. You are responsible for maintaining backups of your data. SlabReady is not responsible for the loss of locally stored data resulting from device failure or replacement, app deletion or reinstallation, accidental deletion, or operating system issues or updates.</p>
+
+    <h2>11. App Store Terms</h2>
+    <p>Your use of the App is also subject to the terms of the platform through which you downloaded it (Google Play). In the event of a conflict between these Terms and the applicable platform terms, the platform terms shall govern with respect to your use of that platform.</p>
+
+    <h2>12. Changes to Terms</h2>
+    <p>We reserve the right to modify these Terms at any time. The "Last updated" date at the top of this document reflects the most recent revision. Continued use of the App after changes constitutes acceptance of the updated Terms.</p>
+
+    <h2>13. Governing Law</h2>
+    <p>These Terms shall be governed by and construed in accordance with the laws of the State of Nevada, without regard to conflict of law principles.</p>
+
+    <h2>14. Contact</h2>
+    <p>For questions about these Terms, please contact us at: <strong>slabreadyapp@gmail.com</strong></p>
+
+    <p class="disclaimer">SlabReady is not affiliated with PSA, BGS, CGC, SGC, or any grading company. All grading estimates are AI-assisted and for preparation purposes only.</p>
+
+  </div>
+
+  <footer>
+    <span class="footer-logo">SLABREADY</span>
+    <ul class="footer-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/privacy.html">Privacy Policy</a></li>
+      <li><a href="/terms.html">Terms of Service</a></li>
+    </ul>
+  </footer>
+
+</body>
+</html>

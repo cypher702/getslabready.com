@@ -223,7 +223,7 @@
     <p class="doc-date">Last updated: August 2026</p>
 
     <div class="highlight-box">
-      <p><strong>SlabReady is built local-first.</strong> Your card images, scans and grading results are stored on your device and are never uploaded to us or to anyone else. Signing in is optional. If you choose to sign in, or if you look up card pricing, a small amount of information leaves your device — sections 2.5 and 2.6 explain exactly what, and nothing else does.</p>
+      <p><strong>SlabReady is built local-first.</strong> Your card images, scans and grading results are stored on your device and are never uploaded to us or to anyone else. Signing in is optional. If you choose to sign in, look up card pricing, or subscribe to SlabReady Pro, a small amount of information leaves your device — sections 2.5 to 2.7 explain exactly what, and nothing else does.</p>
     </div>
 
     <h2>1. Overview</h2>
@@ -254,7 +254,7 @@
     <p>SlabReady uses <strong>Supabase</strong> as its authentication provider. There are two cases:</p>
     <ul>
       <li><strong>If you do not sign in:</strong> users who have not signed in are assigned an anonymous session identifier solely to enable pricing lookup functionality. It is a randomly generated value with no name, email address, or other personal information attached to it. It is not used for analytics, advertising, profiling, or tracking you across apps or websites.</li>
-      <li><strong>If you sign in with Google:</strong> we receive your <strong>email address</strong> and a <strong>unique user identifier</strong> from Google, and these are stored by Supabase on our behalf. We do not receive your Google password. We request only your basic profile and email address.</li>
+      <li><strong>If you sign in with Google:</strong> we receive your <strong>email address</strong>, your <strong>name</strong>, your <strong>Google profile picture</strong> and a <strong>unique user identifier</strong> from Google, and these are stored by Supabase on our behalf. We do not receive your Google password. Google's sign-in returns your basic profile together with your email address. SlabReady never displays your name or picture anywhere in the app and does not use them for any purpose, but we do receive and store them, so we disclose them here.</li>
     </ul>
     <p>Signing in is entirely optional. SlabReady's scanning, grading, and submission-tracking features work fully without an account. At present an account is used only to identify you to our pricing service — it does not upload, back up, or synchronise any of your data.</p>
 
@@ -267,16 +267,20 @@
     </ul>
     <p>Requests for graded pricing pass through a server we operate (hosted by Supabase) so that we can cache results and limit how often the upstream service is queried. That server records the card identifier requested and the time of the request, associated with your account identifier, for rate-limiting and caching only. It does not receive or store your images, scans, or grades.</p>
 
+    <h3>2.7 Purchases and Subscriptions</h3>
+    <p>If you subscribe to SlabReady Pro, the payment itself is handled entirely by <strong>Google Play</strong>. We never see or store your payment details. To know whether your subscription is active, we use <strong>RevenueCat</strong>, which receives your account identifier and the purchase information Google Play reports to it. Your email address, name and profile picture are not sent to RevenueCat.</p>
+    <p>Our server keeps a record of each subscription event — the product purchased, the transaction identifier, whether the subscription is active, and when the event occurred — associated with your account identifier. This is what tells the app whether your Pro features are unlocked, and we keep it as a billing and fraud-prevention record.</p>
+
     <h2>3. Information We Do Not Collect</h2>
     <p>SlabReady does <strong>not</strong> collect:</p>
     <ul>
-      <li>Your name, postal address, or phone number</li>
+      <li>Your postal address or phone number</li>
       <li>Your location data</li>
       <li>Device identifiers for advertising or cross-app tracking</li>
       <li>Usage analytics or behavioural data — SlabReady contains no analytics or crash-reporting software of any kind</li>
       <li>Your card images, scans, or grading results — these never leave your device</li>
     </ul>
-    <p>If you sign in with Google we do receive your email address, as described in section 2.5. If you do not sign in, we hold no information that identifies you personally.</p>
+    <p>If you sign in with Google we do receive your email address, name and profile picture, as described in section 2.5. If you do not sign in, we hold no information that identifies you personally.</p>
 
     <h2>4. Local Storage</h2>
     <p>App data is stored on your device. Saved scans, grading results and subgrades, submission records and notes, app preferences, and onboarding progress are stored in the app's local database, and card images are stored as files in the app's private storage area.</p>
@@ -286,8 +290,10 @@
     <p>SlabReady requests access to your device camera solely for the purpose of capturing card images for grading analysis. Camera access is used only when you actively initiate a scan within the app. We do not access your camera at any other time.</p>
 
     <h2>6. Third-Party Services</h2>
-    <p><strong>Google Sign-In</strong> — used only if you choose to sign in. Google provides us with your email address and a unique user identifier. Google's privacy policy is available at policies.google.com/privacy.</p>
-    <p><strong>Supabase</strong> — our authentication and server provider. Supabase stores your account record (anonymous identifier, or email address and user identifier if you sign in) and runs the pricing service described in section 2.6. Supabase's privacy policy is available at supabase.com/privacy.</p>
+    <p><strong>Google Sign-In</strong> — used only if you choose to sign in. Google provides us with your email address, name, profile picture and a unique user identifier. Google's privacy policy is available at policies.google.com/privacy.</p>
+    <p><strong>Supabase</strong> — our authentication and server provider. Supabase stores your account record (anonymous identifier, or email address, name, profile picture and user identifier if you sign in) and runs the pricing service described in section 2.6. Supabase's privacy policy is available at supabase.com/privacy.</p>
+    <p><strong>Google Play</strong> — processes SlabReady Pro subscription payments. We do not receive or store your payment details. Google's privacy policy is available at policies.google.com/privacy.</p>
+    <p><strong>RevenueCat</strong> — manages subscription entitlements. Receives your account identifier and Google Play purchase information only — no email address, name or profile picture. Their privacy policy is available at revenuecat.com/privacy.</p>
     <p><strong>TCGdex</strong> — used for raw card pricing and for confirming card identity. Receives card set and number only. No images or personal data.</p>
     <p><strong>PokemonPriceTracker.com</strong> — used for graded card pricing. Receives card set and number only, via our server. No images or personal data.</p>
 
@@ -302,7 +308,8 @@
       <li><strong>In the app</strong> — open <strong>Settings</strong>, and under <strong>Account</strong> tap <strong>Delete Account</strong>.</li>
       <li><strong>If you have already uninstalled</strong> — email <strong><a href="mailto:slabreadyapp@gmail.com?subject=Delete%20my%20account">slabreadyapp@gmail.com</a></strong> from the address you signed in with. We will delete your account and confirm within 30 days.</li>
     </ul>
-    <p>Deleting your account removes your email address, user identifier, and pricing-request history from our systems. Billing and transaction records are retained where we are required to keep them for tax, accounting and fraud-prevention purposes.</p>
+    <p>Deleting your account removes your email address, name, profile picture, user identifier, subscription entitlement records, and pricing-request history from our systems.</p>
+    <p>Records of subscription transactions are <strong>not</strong> deleted, because we are required to keep them for tax, accounting and fraud-prevention purposes. What is removed from them is the link to you: your account identifier is cleared, so what remains is a billing record that is no longer connected to your identity.</p>
     <p>Your card images, scans, grading results and submission records are stored only on your device and are not affected by account deletion. To remove those, delete them within the app, clear the app's data, or uninstall the app.</p>
     <p><strong>Deleting your account does not cancel a SlabReady Pro subscription.</strong> Subscriptions are billed by Google Play and must be cancelled there. Full instructions are on our <a href="/delete-account.html">account deletion page</a>.</p>
 

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — SlabReady</title>
-  <meta name="description" content="SlabReady Privacy Policy. Card scans and images are stored locally on your device. Optional sign-in and card pricing lookups are explained in full." />
+  <title>Privacy Policy — SlabCycle</title>
+  <meta name="description" content="SlabCycle privacy policy: what stays on your phone, what reaches our server, and who else sees what." />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -204,15 +204,56 @@
       .nav-links { gap: 1rem; }
       .doc-wrap { padding: 2.5rem 1.25rem 4rem; }
     }
+
+    .doc-wrap ol {
+      margin: 0.5rem 0 1rem 1.5rem;
+    }
+
+    .doc-wrap ol li {
+      font-size: 0.95rem;
+      color: #c0c0d0;
+      margin-bottom: 0.4rem;
+    }
+
+    .doc-wrap li ul {
+      margin: 0.5rem 0 0 1.25rem;
+    }
+
+    .doc-wrap a {
+      color: var(--cyan);
+      text-decoration: none;
+    }
+
+    .doc-wrap a:hover { text-decoration: underline; }
+
+    .doc-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .doc-table th, .doc-table td {
+      text-align: left;
+      padding: 0.6rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      color: #c0c0d0;
+      vertical-align: top;
+    }
+
+    .doc-table th {
+      color: var(--text);
+      font-weight: 600;
+    }
   </style>
 </head>
 <body>
 
   <nav>
-    <a class="nav-logo" href="/">SLABREADY</a>
+    <a class="nav-logo" href="/">SLABCYCLE</a>
     <ul class="nav-links">
-      <li><a href="/privacy.html">Privacy</a></li>
-      <li><a href="/terms.html">Terms</a></li>
+      <li><a href="/privacy">Privacy</a></li>
+      <li><a href="/terms">Terms</a></li>
     </ul>
   </nav>
 
@@ -220,122 +261,105 @@
 
     <p class="doc-eyebrow">Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="doc-date">Last updated: August 2026</p>
+    <p class="doc-date">Last updated: December 12, 2026 (version 1.2.0)</p>
 
     <div class="highlight-box">
-      <p><strong>SlabReady is built local-first.</strong> Your card images, scans and grading results are stored on your device and are never uploaded to us or to anyone else. Signing in is optional. If you choose to sign in, look up card pricing, or subscribe to SlabReady Pro, a small amount of information leaves your device — sections 2.5 to 2.7 explain exactly what, and nothing else does.</p>
+      <p>SlabCycle ("we", "us") helps trading-card collectors photograph, measure and prepare cards for grading. This policy explains what stays on your phone, what reaches our server, and who else sees what.</p>
     </div>
 
-    <h2>1. Overview</h2>
-    <p>SlabReady ("we," "us," or "our") is a mobile application designed to help trading card collectors prepare cards for professional grading submission. This Privacy Policy explains how SlabReady handles your information when you use our application.</p>
-
-    <h2>2. Information We Collect</h2>
-
-    <h3>2.1 Camera and Images</h3>
-    <p>SlabReady requires access to your device camera to capture images of trading cards for analysis. Card images are:</p>
+    <h2>1. What stays on your phone</h2>
     <ul>
-      <li>Captured and processed locally on your device</li>
-      <li>Stored in your device's local app storage</li>
-      <li>Never uploaded to SlabReady servers</li>
-      <li>Never sent to any third party</li>
+      <li><strong>Card photos</strong> you take or pick, except the smaller copy sent to identify a card (section 3).</li>
+      <li><strong>Scans and measurements:</strong> centering, edge and corner measurements, your ratings and notes.</li>
+      <li><strong>Portfolio, binders and Submissions:</strong> your cards, values, purchase prices, grades, cert numbers and slab photos.</li>
+      <li><strong>Your settings.</strong></li>
     </ul>
-    <p>This remains true whether or not you sign in. Signing in does not upload, back up, or synchronise your images or scans.</p>
-
-    <h3>2.2 Scan and Grading Data</h3>
-    <p>When you scan a card, SlabReady generates grading analysis data including centering measurements, corner analysis, edge analysis, and surface review. This data is stored locally on your device only, associated with the card images you capture, and retained until you delete it from within the app.</p>
-
-    <h3>2.3 Submission Records</h3>
-    <p>Submission tracking data, card notes, and submission notes you create are stored locally on your device and are not transmitted anywhere.</p>
-
-    <h3>2.4 Card Identification</h3>
-    <p>Card identification in SlabReady is manual: you select the card's set and type its collector number. To confirm the card, SlabReady looks that set and number up with TCGdex (see section 2.6). No images and no personal information are sent as part of identification.</p>
-
-    <h3>2.5 Account Information</h3>
-    <p>SlabReady uses <strong>Supabase</strong> as its authentication provider. There are two cases:</p>
+    <p>SlabCycle does not ask for access to your photo library. When you choose a photo, Android's photo picker gives the app only that photo. Saving an image to your gallery happens only when you ask.</p>
+    <p>Uninstalling the app deletes this data from your phone.</p>
+    <h2>2. Your account</h2>
+    <p>You can measure cards without an account. Identifying a card from a photo and SC Assist need a free account.</p>
     <ul>
-      <li><strong>If you do not sign in:</strong> users who have not signed in are assigned an anonymous session identifier solely to enable pricing lookup functionality. It is a randomly generated value with no name, email address, or other personal information attached to it. It is not used for analytics, advertising, profiling, or tracking you across apps or websites.</li>
-      <li><strong>If you sign in with Google:</strong> we receive your <strong>email address</strong>, your <strong>name</strong>, your <strong>Google profile picture</strong> and a <strong>unique user identifier</strong> from Google, and these are stored by Supabase on our behalf. We do not receive your Google password. Google's sign-in returns your basic profile together with your email address. SlabReady never displays your name or picture anywhere in the app and does not use them for any purpose, but we do receive and store them, so we disclose them here.</li>
+      <li><strong>Sign-in:</strong> with Google, handled by our backend provider, Supabase.</li>
+      <li><strong>What we receive:</strong> your <strong>email address</strong> and an <strong>account ID</strong>.</li>
+      <li><strong>What we never see:</strong> your Google password.</li>
     </ul>
-    <p>Signing in is entirely optional. SlabReady's scanning, grading, and submission-tracking features work fully without an account. At present an account is used only to identify you to our pricing service — it does not upload, back up, or synchronise any of your data.</p>
-
-    <h3>2.6 Card Pricing Lookups</h3>
-    <p>When you look up pricing for a scanned card, we send the card's identifying information (such as its set and number) to third-party pricing services. <strong>No personal information about you is included in these requests.</strong> Specifically, your email address, account identifier, name, card images, scans, grading results, and submission records are not sent to them.</p>
-    <p>The services we use for this are:</p>
+    <h2>3. Identifying a card from a photo</h2>
+    <p>When you ask SlabCycle to identify a card:</p>
+    <ol>
+      <li>The app sends a smaller copy of the card photo to <strong>our server</strong>.</li>
+      <li>Our server sends it to our card-identification partners, <strong>CardSight</strong> and <strong>TCG API</strong>.</li>
+      <li>They return the card's name, set and number, and sometimes a market price.</li>
+    </ol>
+    <p>Our server does not store the photo or write it to a log.</p>
+    <h2>4. SC Assist</h2>
+    <p>SC Assist sends a smaller copy of the card photo through our server to <strong>Anthropic</strong> (the Claude AI model). Anthropic reads the card's printed facts and suggests starting lines for measuring.</p>
     <ul>
-      <li><strong>TCGdex</strong> — used for raw (ungraded) market pricing. The request contains card identity only. Their privacy information is available at tcgdex.dev.</li>
-      <li><strong>PokemonPriceTracker.com</strong> — used for graded market pricing. The request is made by our own server on your behalf and contains card identity only. Their privacy information is available at pokemonpricetracker.com.</li>
+      <li>Our server does not store the photo.</li>
+      <li>Under Anthropic's commercial terms, these inputs are not used to train its models.</li>
     </ul>
-    <p>Requests for graded pricing pass through a server we operate (hosted by Supabase) so that we can cache results and limit how often the upstream service is queried. That server records the card identifier requested and the time of the request, associated with your account identifier, for rate-limiting and caching only. It does not receive or store your images, scans, or grades.</p>
-
-    <h3>2.7 Purchases and Subscriptions</h3>
-    <p>If you subscribe to SlabReady Pro, the payment itself is handled entirely by <strong>Google Play</strong>. We never see or store your payment details. To know whether your subscription is active, we use <strong>RevenueCat</strong>, which receives your account identifier and the purchase information Google Play reports to it. Your email address, name and profile picture are not sent to RevenueCat.</p>
-    <p>Our server keeps a record of each subscription event — the product purchased, the transaction identifier, whether the subscription is active, and when the event occurred — associated with your account identifier. This is what tells the app whether your Pro features are unlocked, and we keep it as a billing and fraud-prevention record.</p>
-
-    <h2>3. Information We Do Not Collect</h2>
-    <p>SlabReady does <strong>not</strong> collect:</p>
+    <h2>5. Prices and card details</h2>
+    <p>Our server looks up prices from <strong>PokeTrace</strong> and <strong>TCGdex</strong> (which carries TCGplayer prices), <strong>by card, never by person</strong>. Prices are cached on our server and shared by all users. No personal information is sent to these services.</p>
+    <p>To show card names, numbers and pictures, the app asks <strong>TCGdex</strong> and the <strong>Pokémon TCG API</strong> about a card (its set, number or name). These requests contain no personal information.</p>
+    <h2>6. What our server keeps about you</h2>
+    <p>When you're signed in:</p>
     <ul>
-      <li>Your postal address or phone number</li>
-      <li>Your location data</li>
-      <li>Device identifiers for advertising or cross-app tracking</li>
-      <li>Usage analytics or behavioural data — SlabReady contains no analytics or crash-reporting software of any kind</li>
-      <li>Your card images, scans, or grading results — these never leave your device</li>
+      <li><strong>A record of each paid lookup:</strong> which service (for example card ID or SC Assist), when, whether it worked, and its cost. It never contains your photo. We use it to keep costs fair, enforce daily limits and spot abuse.</li>
+      <li><strong>Your free-scan count:</strong> the number of scans in the last 7 days, for the free limit.</li>
+      <li><strong>Your plan:</strong> Pro, trial or tester, and when it ends.
+        <ul>
+          <li>Purchases are handled by <strong>Google Play</strong> and <strong>RevenueCat</strong>.</li>
+          <li>We keep a record of each purchase event. We never see your card or payment details.</li>
+        </ul>
+      </li>
     </ul>
-    <p>If you sign in with Google we do receive your email address, name and profile picture, as described in section 2.5. If you do not sign in, we hold no information that identifies you personally.</p>
-
-    <h2>4. Local Storage</h2>
-    <p>App data is stored on your device. Saved scans, grading results and subgrades, submission records and notes, app preferences, and onboarding progress are stored in the app's local database, and card images are stored as files in the app's private storage area.</p>
-    <p>You can delete all locally stored app data at any time by uninstalling the app or clearing app data through your device's Settings.</p>
-
-    <h2>5. Camera Permission</h2>
-    <p>SlabReady requests access to your device camera solely for the purpose of capturing card images for grading analysis. Camera access is used only when you actively initiate a scan within the app. We do not access your camera at any other time.</p>
-
-    <h2>6. Third-Party Services</h2>
-    <p><strong>Google Sign-In</strong> — used only if you choose to sign in. Google provides us with your email address, name, profile picture and a unique user identifier. Google's privacy policy is available at policies.google.com/privacy.</p>
-    <p><strong>Supabase</strong> — our authentication and server provider. Supabase stores your account record (anonymous identifier, or email address, name, profile picture and user identifier if you sign in) and runs the pricing service described in section 2.6. Supabase's privacy policy is available at supabase.com/privacy.</p>
-    <p><strong>Google Play</strong> — processes SlabReady Pro subscription payments. We do not receive or store your payment details. Google's privacy policy is available at policies.google.com/privacy.</p>
-    <p><strong>RevenueCat</strong> — manages subscription entitlements. Receives your account identifier and Google Play purchase information only — no email address, name or profile picture. Their privacy policy is available at revenuecat.com/privacy.</p>
-    <p><strong>TCGdex</strong> — used for raw card pricing and for confirming card identity. Receives card set and number only. No images or personal data.</p>
-    <p><strong>PokemonPriceTracker.com</strong> — used for graded card pricing. Receives card set and number only, via our server. No images or personal data.</p>
-
-    <h2>7. AI-Assisted Analysis</h2>
-    <p>SlabReady provides AI-assisted grading estimates and submission outlooks intended to help collectors prepare cards for professional grading.</p>
-    <p>All grades, subgrades, and submission outlooks generated by SlabReady are estimates only and are not official grades issued by PSA, BGS, CGC, SGC, or any grading company. Actual grading outcomes may vary.</p>
-    <p>No grading analysis data is transmitted to SlabReady servers. All analysis is performed locally on your device.</p>
-
-    <h2 id="delete-account">8. Deleting Your Account</h2>
-    <p>You can delete your SlabReady account at any time, in either of two ways:</p>
+    <h2>7. Crash reports</h2>
+    <p>If the app crashes, it sends a crash report to <strong>Sentry</strong>, our crash-reporting provider, so we can fix the problem. A report contains the technical error, the app version, the Android version and the phone model.</p>
     <ul>
-      <li><strong>In the app</strong> — open <strong>Settings</strong>, and under <strong>Account</strong> tap <strong>Delete Account</strong>.</li>
-      <li><strong>If you have already uninstalled</strong> — email <strong><a href="mailto:slabreadyapp@gmail.com?subject=Delete%20my%20account">slabreadyapp@gmail.com</a></strong> from the address you signed in with. We will delete your account and confirm within 30 days.</li>
+      <li>It never contains your name, email address, account ID, photos, card data or the text you type.</li>
+      <li>We remove the phone's name, network addresses and web addresses' parameters before a report is sent.</li>
+      <li>We don't use session replay: crash reports contain no screen recordings or screenshots.</li>
     </ul>
-    <p>Deleting your account removes your email address, name, profile picture, user identifier, subscription entitlement records, and pricing-request history from our systems.</p>
-    <p>Records of subscription transactions are <strong>not</strong> deleted, because we are required to keep them for tax, accounting and fraud-prevention purposes. What is removed from them is the link to you: your account identifier is cleared, so what remains is a billing record that is no longer connected to your identity.</p>
-    <p>Your card images, scans, grading results and submission records are stored only on your device and are not affected by account deletion. To remove those, delete them within the app, clear the app's data, or uninstall the app.</p>
-    <p><strong>Deleting your account does not cancel a SlabReady Pro subscription.</strong> Subscriptions are billed by Google Play and must be cancelled there. Full instructions are on our <a href="/delete-account.html">account deletion page</a>.</p>
+    <h2>8. Who we share data with</h2>
+    <p>We do not sell your data and we do not show ads. We use these service providers, which process data on our behalf to make the app work:</p>
+    <table class="doc-table">
+      <thead><tr><th>Provider</th><th>What for</th></tr></thead>
+      <tbody>
+        <tr><td>Supabase</td><td>accounts, database, server functions</td></tr>
+        <tr><td>CardSight and TCG API</td><td>identifying cards from photos</td></tr>
+        <tr><td>Anthropic</td><td>SC Assist</td></tr>
+        <tr><td>PokeTrace and TCGdex</td><td>prices (no personal data)</td></tr>
+        <tr><td>RevenueCat and Google Play</td><td>subscriptions</td></tr>
+        <tr><td>Google</td><td>sign-in</td></tr>
+        <tr><td>Sentry</td><td>crash reports (no personal data)</td></tr>
+        <tr><td>Pokémon TCG API</td><td>card details (no personal data)</td></tr>
+      </tbody>
+    </table>
+    <h2>9. Deleting your data</h2>
+    <p><strong>In the app:</strong> Settings → Delete account.</p>
+    <ul>
+      <li><strong>Deleted right away:</strong> your account, your plan rows, your scan count and any server copy of your data.</li>
+      <li><strong>Kept, but no longer linked to you:</strong> records of paid lookups and purchase events. We need them for costs, billing and refunds.</li>
+    </ul>
+    <p><strong>By email:</strong> write to <strong><a href="mailto:support@getslabcycle.com">support@getslabcycle.com</a></strong> from the address you signed in with, and we will delete your account within <strong>30 days</strong>.</p>
+    <p><strong>On your phone:</strong> uninstall the app to remove what's stored there.</p>
+    <h2>10. Test builds</h2>
+    <p>"SlabCycle Preview" test builds talk to a separate test server. Test data may be reset between builds. The rest of this policy applies the same way.</p>
+    <h2>11. Children</h2>
+    <p>SlabCycle is not directed to children under 13, and we do not knowingly collect their data.</p>
+    <h2>12. Changes and contact</h2>
+    <p>If this policy changes, we'll update the date at the top. Questions: <strong><a href="mailto:support@getslabcycle.com">support@getslabcycle.com</a></strong>.</p>
 
-    <h2>9. Children's Privacy</h2>
-    <p>SlabReady is not directed at children under the age of 13. We do not knowingly collect any information from children. If you believe a child under 13 has used the app, please contact us and we will take appropriate steps.</p>
-
-    <h2>10. Data Security</h2>
-    <p>Card images, scans and grading data are stored locally on your device, so the security of that data depends on your device's security settings. We recommend using a screen lock and keeping your device software up to date.</p>
-    <p>Account information and pricing requests are transmitted over encrypted connections (HTTPS) and stored by Supabase.</p>
-
-    <h2>11. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. We encourage users to review this Privacy Policy periodically for any updates. The "Last updated" date at the top of this policy reflects the most recent revision.</p>
-
-    <h2>12. Contact Us</h2>
-    <p>If you have questions about this Privacy Policy, please contact us at: <strong>slabreadyapp@gmail.com</strong></p>
-
-    <p class="disclaimer">SlabReady is not affiliated with PSA, BGS, CGC, SGC, or any grading company.</p>
+    <p class="disclaimer">SlabCycle is not affiliated with PSA, BGS, CGC, SGC, or any grading company.</p>
 
   </div>
 
   <footer>
-    <span class="footer-logo">SLABREADY</span>
+    <span class="footer-logo">SLABCYCLE</span>
     <ul class="footer-links">
       <li><a href="/">Home</a></li>
-      <li><a href="/privacy.html">Privacy Policy</a></li>
-      <li><a href="/terms.html">Terms of Service</a></li>
+      <li><a href="/privacy">Privacy Policy</a></li>
+      <li><a href="/terms">Terms of Service</a></li>
+      <li><a href="/delete-account">Delete account</a></li>
     </ul>
   </footer>
 

@@ -261,7 +261,7 @@
 
     <p class="doc-eyebrow">Legal</p>
     <h1>Privacy Policy</h1>
-    <p class="doc-date">Last updated: December 12, 2026 (version 1.2.0)</p>
+    <p class="doc-date">Last updated: December 14, 2026 (version 1.2.0, Android and iPhone)</p>
 
     <div class="highlight-box">
       <p>SlabCycle ("we", "us") helps trading-card collectors photograph, measure and prepare cards for grading. This policy explains what stays on your phone, what reaches our server, and who else sees what.</p>
@@ -274,14 +274,14 @@
       <li><strong>Portfolio, binders and Submissions:</strong> your cards, values, purchase prices, grades, cert numbers and slab photos.</li>
       <li><strong>Your settings.</strong></li>
     </ul>
-    <p>SlabCycle does not ask for access to your photo library. When you choose a photo, Android's photo picker gives the app only that photo. Saving an image to your gallery happens only when you ask.</p>
+    <p>SlabCycle does not ask for access to your photo library. When you choose a photo, your phone's photo picker (Android or iPhone) gives the app only that photo. Saving an image to your gallery or Photos library happens only when you ask; on iPhone, iOS asks your permission the first time.</p>
     <p>Uninstalling the app deletes this data from your phone.</p>
     <h2>2. Your account</h2>
     <p>You can measure cards without an account. Identifying a card from a photo and SC Assist need a free account.</p>
     <ul>
-      <li><strong>Sign-in:</strong> with Google, handled by our backend provider, Supabase.</li>
-      <li><strong>What we receive:</strong> your <strong>email address</strong> and an <strong>account ID</strong>.</li>
-      <li><strong>What we never see:</strong> your Google password.</li>
+      <li><strong>Sign-in:</strong> with Google or with Apple (Sign in with Apple), handled by our backend provider, Supabase.</li>
+      <li><strong>What we receive:</strong> your <strong>email address</strong> and an <strong>account ID</strong>. With Sign in with Apple we ask Apple for your email only; if you choose "Hide My Email", we receive an Apple relay address instead of your real one.</li>
+      <li><strong>What we never see:</strong> your Google or Apple password.</li>
     </ul>
     <h2>3. Identifying a card from a photo</h2>
     <p>When you ask SlabCycle to identify a card:</p>
@@ -307,13 +307,13 @@
       <li><strong>Your free-scan count:</strong> the number of scans in the last 7 days, for the free limit.</li>
       <li><strong>Your plan:</strong> Pro, trial or tester, and when it ends.
         <ul>
-          <li>Purchases are handled by <strong>Google Play</strong> and <strong>RevenueCat</strong>.</li>
+          <li>Purchases are handled by <strong>Google Play</strong> (Android) or the <strong>Apple App Store</strong> (iPhone), together with <strong>RevenueCat</strong>, which tells our server which plan you have. Apple and Google take the payment.</li>
           <li>We keep a record of each purchase event. We never see your card or payment details.</li>
         </ul>
       </li>
     </ul>
     <h2>7. Crash reports</h2>
-    <p>If the app crashes, it sends a crash report to <strong>Sentry</strong>, our crash-reporting provider, so we can fix the problem. A report contains the technical error, the app version, the Android version and the phone model.</p>
+    <p>If the app crashes, it sends a crash report to <strong>Sentry</strong>, our crash-reporting provider, so we can fix the problem. A report contains the technical error, the app version, the Android or iOS version and the phone model.</p>
     <ul>
       <li>It never contains your name, email address, account ID, photos, card data or the text you type.</li>
       <li>We remove the phone's name, network addresses and web addresses' parameters before a report is sent.</li>
@@ -328,16 +328,17 @@
         <tr><td>CardSight and TCG API</td><td>identifying cards from photos</td></tr>
         <tr><td>Anthropic</td><td>SC Assist</td></tr>
         <tr><td>PokeTrace and TCGdex</td><td>prices (no personal data)</td></tr>
-        <tr><td>RevenueCat and Google Play</td><td>subscriptions</td></tr>
-        <tr><td>Google</td><td>sign-in</td></tr>
+        <tr><td>RevenueCat, Google Play and Apple App Store</td><td>subscriptions</td></tr>
+        <tr><td>Google and Apple</td><td>sign-in</td></tr>
         <tr><td>Sentry</td><td>crash reports (no personal data)</td></tr>
         <tr><td>Pokémon TCG API</td><td>card details (no personal data)</td></tr>
       </tbody>
     </table>
     <h2>9. Deleting your data</h2>
-    <p><strong>In the app:</strong> Settings → Delete account.</p>
+    <p><strong>In the app:</strong> Settings → Delete account. Deleting your account does not cancel a subscription: cancel it in Google Play or in your Apple Account settings (see <a href="/delete-account">Delete account</a>).</p>
     <ul>
       <li><strong>Deleted right away:</strong> your account, your plan rows, your scan count and any server copy of your data.</li>
+      <li><strong>Sign in with Apple:</strong> if you signed in with Apple, we also ask Apple to revoke SlabCycle's access to your Apple ID, so the app no longer appears under "Sign in with Apple" in your Apple Account settings.</li>
       <li><strong>Kept, but no longer linked to you:</strong> records of paid lookups and purchase events. We need them for costs, billing and refunds.</li>
     </ul>
     <p><strong>By email:</strong> write to <strong><a href="mailto:support@getslabcycle.com">support@getslabcycle.com</a></strong> from the address you signed in with, and we will delete your account within <strong>30 days</strong>.</p>

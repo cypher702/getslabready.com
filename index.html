@@ -122,43 +122,16 @@
 
     .cta-row {
       display: flex;
-      gap: 1rem;
+      gap: 1.25rem;
       justify-content: center;
       flex-wrap: wrap;
     }
 
-    .btn-primary {
-      display: inline-block;
-      background: var(--cyan);
-      color: #000;
-      font-family: var(--mono);
-      font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      text-decoration: none;
-      padding: 0.85rem 2rem;
-      border-radius: 3px;
-      transition: opacity 0.2s;
-    }
-
-    .btn-primary:hover { opacity: 0.85; }
-
-    .btn-ghost {
-      display: inline-block;
-      border: 1px solid var(--border);
-      color: var(--muted);
-      font-family: var(--mono);
-      font-size: 0.8rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      text-decoration: none;
-      padding: 0.85rem 2rem;
-      border-radius: 3px;
-      transition: border-color 0.2s, color 0.2s;
-    }
-
-    .btn-ghost:hover { border-color: var(--muted); color: var(--text); }
+    /* STORE BADGES: Google's picture has its own empty edge, the margin trims it so both look the same height */
+    .badge { display: inline-flex; align-items: center; height: 56px; }
+    .badge img { display: block; }
+    .badge-apple { width: 168px; height: 56px; }
+    .badge-google { width: 215px; height: 83px; margin: -13.5px; }
 
     /* DIVIDER */
     .rule {
@@ -292,13 +265,13 @@
   </nav>
 
   <section class="hero">
-    <p class="eyebrow">Android — Google Play</p>
+    <p class="eyebrow">iPhone and Android</p>
     <h1>Scan your cards<br>before you <span>submit.</span></h1>
     <p class="tagline">Scan. Measure. Inspect. Document.</p>
     <p class="hero-sub">Measure centering, inspect corners, edges and surface, and document every card before the envelope closes.</p>
     <div class="cta-row">
-      <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.ru702.slabready" target="_blank" rel="noopener">Download on Android</a>
-      <span class="btn-ghost" aria-disabled="true" style="cursor: default;">iPhone — Coming soon</span>
+      <a class="badge" href="https://apps.apple.com/app/id6829420446" target="_blank" rel="noopener"><img class="badge-apple" src="/badge-app-store.svg" width="168" height="56" alt="Download on the App Store" /></a>
+      <a class="badge" href="https://play.google.com/store/apps/details?id=com.ru702.slabready" target="_blank" rel="noopener"><img class="badge-google" src="/badge-google-play.png" width="215" height="83" alt="Get it on Google Play" /></a>
     </div>
   </section>
 
@@ -347,7 +320,7 @@
       <li><a href="/delete-account">Delete account</a></li>
       <li><a href="mailto:support@getslabcycle.com">Contact</a></li>
     </ul>
-    <p class="footer-disclaimer">SlabCycle is not affiliated with PSA, BGS, CGC, SGC, or any grading company. Outlooks are estimates to help you prepare, not grades.</p>
+    <p class="footer-disclaimer">SlabCycle is not affiliated with PSA, BGS, CGC, SGC, or any grading company. Outlooks are estimates to help you prepare, not grades. App Store is a trademark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
   </footer>
 
 </body>
